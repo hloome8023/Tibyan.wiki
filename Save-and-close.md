@@ -3,9 +3,9 @@
 
 #  Detaild Overview
 
-###  [How to download the corrected taxt]()
+###  [How to download the corrected taxt](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-download-the-corrected-taxt)
 
-###  [How to restar](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-restart)
+###  [How to restart](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-restart)
 
 
 ###  [How to exit]()
