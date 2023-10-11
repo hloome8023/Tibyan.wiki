@@ -5,7 +5,7 @@
 
 ###  [How to download the corrected taxt]()
 
-###  [How to restar]()
+###  [How to restar](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-restart)
 
 
 ###  [How to exit]()
