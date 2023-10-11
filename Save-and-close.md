@@ -8,7 +8,7 @@
 ###  [How to restart](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-restart)
 
 
-###  [How to exit]()
+###  [How to exit](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-exit)
 
 
 # Example
