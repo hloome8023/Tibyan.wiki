@@ -1,8 +1,8 @@
-# sammry
+# Summary
 
-# over 
+# Detailed overview
 
 ### [FAQ]()
 ### [error codes]()
 
-# ex
+# Example
