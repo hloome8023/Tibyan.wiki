@@ -4,7 +4,7 @@
 # Detailed Overview
  [How to upload the file](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
 
- [How to write the text]()
+ [How to write the text](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-write-the-text)
 
  [How to Correct the text]()
 
