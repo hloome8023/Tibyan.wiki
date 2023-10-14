@@ -19,4 +19,4 @@
     
 
 # Exmlpe
-  Screenshot
+  Screenshot (interfase)
