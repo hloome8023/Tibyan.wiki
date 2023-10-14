@@ -10,5 +10,6 @@
 
 ###  [How to exit](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-exit)
 
+(ممكن يكونو مع بعض؟)
 
 # Example
