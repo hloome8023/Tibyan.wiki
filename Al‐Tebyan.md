@@ -1,16 +1,16 @@
 # Summary
    Al‐Tebyan is a goood
 
-# Detaild Overview
+# Detailed Overview
    What Al‐Tebyan:
 
-## [About](https://github.com/hloome8023/Al-Tebyan/wiki/About/_edit)
+### [About](https://github.com/hloome8023/Al-Tebyan/wiki/About/_edit)
 
-     2-[Start]()
+### [Start](https://github.com/hloome8023/Al-Tebyan/wiki/Start)
 
-     3-[Save]()
+### [Save]()
 
-     4-[Support]()
+### [Support]()
 
      
 
