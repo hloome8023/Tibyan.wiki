@@ -1,4 +1,5 @@
 # Summary
+Discover how to quickly and easily solve common coding errors and get answers to frequently asked questions in this section. Your coding issues will be resolved in no time
 
 # Detailed overview
 
