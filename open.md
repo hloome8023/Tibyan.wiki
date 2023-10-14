@@ -11,4 +11,4 @@
 (functional duc?)
 
 
-(task 2?)
+(how to apluad 2?)
