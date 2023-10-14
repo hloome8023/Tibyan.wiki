@@ -1,8 +1,8 @@
 # Summary
-   Al‐Tebyan is a goood
+   Al‐Tebyan is a program used to check the grammatical accuracy and linguistic rules in written texts.
 
-# Detailed Overview
-   What Al‐Tebyan:
+# Detailed overview 
+   What is Al‐Tebyan:
 
 ### [About](https://github.com/hloome8023/Al-Tebyan/wiki/About/_edit)
 
@@ -10,7 +10,7 @@
 
 ### [Save and close](https://github.com/hloome8023/Al-Tebyan/wiki/Save-and-close)
 
-### [Support]()
+### [Support](https://github.com/hloome8023/Al-Tebyan/wiki/support)
 
      
 
