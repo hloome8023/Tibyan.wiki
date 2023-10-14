@@ -4,13 +4,13 @@
 # Detailed overview 
    What is Al‐Tebyan:
 
-### [About](https://github.com/hloome8023/Al-Tebyan/wiki/About/_edit)
+ [About](https://github.com/hloome8023/Al-Tebyan/wiki/About/_edit)
 
-### [Start](https://github.com/hloome8023/Al-Tebyan/wiki/Start)
+ [Start](https://github.com/hloome8023/Al-Tebyan/wiki/Start)
 
-### [Save and close](https://github.com/hloome8023/Al-Tebyan/wiki/Save-and-close)
+ [Save and close](https://github.com/hloome8023/Al-Tebyan/wiki/Save-and-close)
 
-### [Support](https://github.com/hloome8023/Al-Tebyan/wiki/support)
+ [Support](https://github.com/hloome8023/Al-Tebyan/wiki/support)
 
      
 
