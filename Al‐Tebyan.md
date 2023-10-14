@@ -4,7 +4,7 @@
 # Detailed overview 
    What is Al‐Tebyan:
 
- [About](https://github.com/hloome8023/Al-Tebyan/wiki/About/_edit)
+ [About](https://github.com/hloome8023/Al-Tebyan/wiki/About)
 
  [Start](https://github.com/hloome8023/Al-Tebyan/wiki/Start)
 
