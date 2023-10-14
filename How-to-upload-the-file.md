@@ -1,6 +1,6 @@
 # Summary 
 
-# Prerequistes
+# Prerequisites
 
 # Steps
 
