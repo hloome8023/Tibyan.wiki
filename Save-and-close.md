@@ -1,7 +1,7 @@
 # Summary
 
 
-#  Detailed Overview
+#  Detailed overview
 
 ###  [How to download the corrected taxt](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-download-the-corrected-taxt)
 
