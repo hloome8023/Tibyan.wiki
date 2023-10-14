@@ -11,4 +11,4 @@
 (functional duc?)
 
 
-(how to apluad 2?)
+(how to upload ?)
