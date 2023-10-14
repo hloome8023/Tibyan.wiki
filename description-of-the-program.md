@@ -1,6 +1,0 @@
-# sammry
-
-# over
-
-# ex
-
