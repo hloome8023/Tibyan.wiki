@@ -8,3 +8,5 @@
 
  [How to correct the text](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-Correct-the-text)
 
+# Example
+(interfase)
