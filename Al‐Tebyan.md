@@ -5,6 +5,7 @@
    What is Al‐Tebyan:
 
  [About](https://github.com/hloome8023/Al-Tebyan/wiki/About)
+(تسمية صحيحة؟)
 
  [Start](https://github.com/hloome8023/Al-Tebyan/wiki/Start)
 
