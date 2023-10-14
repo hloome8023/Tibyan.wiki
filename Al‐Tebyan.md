@@ -8,7 +8,7 @@
 
 ### [Start](https://github.com/hloome8023/Al-Tebyan/wiki/Start)
 
-### [Save]()
+### [Save and close](https://github.com/hloome8023/Al-Tebyan/wiki/Save-and-close)
 
 ### [Support]()
 
