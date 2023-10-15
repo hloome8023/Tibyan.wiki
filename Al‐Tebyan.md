@@ -2,7 +2,6 @@
    Al‐Tebyan is a program used to check and correct the grammatical and linguistic(لغوي) rules mistakes in written texts.
 
 # Detailed overview 
-   Al‐Tebyan do:
 
 # About
 ### [description of the program](https://github.com/hloome8023/Al-Tebyan/wiki/description-of-the-program)
