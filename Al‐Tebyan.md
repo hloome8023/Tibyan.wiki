@@ -21,6 +21,9 @@
 
 ### [How to correct the text](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-Correct-the-text)
 
+### [Frequently Asked Questions (FAQ)](https://github.com/hloome8023/Al-Tebyan/wiki/Frequently-Asked-Questions-(FAQ))
+
+### [Error codes](https://github.com/hloome8023/Al-Tebyan/wiki/Error-codes)
 
 
 
