@@ -16,7 +16,7 @@
 ### [How to correct the text](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-Correct-the-text)
 
 
-# end
+# Save and close
 ### [How to download the corrected taxt](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-download-the-corrected-taxt)
 
 ### [How to restart](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-restart)
