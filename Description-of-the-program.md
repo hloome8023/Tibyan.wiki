@@ -5,10 +5,10 @@ The program also analyzes the context and grammatical rules to provide accurate 
 
 
 # Detailed overview
+what is 
 
 # Example
 (functional duc?)
 
 # Next task
-
-(how to upload ?)
+how to upload ?
