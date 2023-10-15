@@ -1,5 +1,5 @@
 # Summary
-   Al‐Tebyan is a program used to check the grammatical accuracy and linguistic() rules in written texts.
+   Al‐Tebyan is a program used to check the grammatical accuracy and linguistic(لغوي) rules in written texts.
 
 # Detailed overview 
    Al‐Tebyan do:
