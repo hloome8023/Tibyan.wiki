@@ -19,5 +19,5 @@
 
     
 
-# Exmlpe
+# Examlpe
   Screenshot (interfase)
