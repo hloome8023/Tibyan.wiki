@@ -15,6 +15,11 @@
 
 ### [How to exit](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-exit)
 
+### [How to upload the file](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
+
+### [How to write the text](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-write-the-text)
+
+### [How to correct the text](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-Correct-the-text)
 
 
 
