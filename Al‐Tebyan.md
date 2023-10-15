@@ -4,6 +4,26 @@
 # Detailed overview 
    What is Al‐Tebyan:
 
+### [open](https://github.com/hloome8023/Al-Tebyan/wiki/open)
+
+### [description of the program](https://github.com/hloome8023/Al-Tebyan/wiki/description-of-the-program)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
  [About](https://github.com/hloome8023/Al-Tebyan/wiki/About)
 (تسمية صحيحة؟)
 
