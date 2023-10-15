@@ -24,7 +24,7 @@
 ### [How to exit](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-exit)
 
 
-# Suuport
+# Support
 ### [Frequently Asked Questions (FAQ)](https://github.com/hloome8023/Al-Tebyan/wiki/Frequently-Asked-Questions-(FAQ))
 
 ### [Error codes](https://github.com/hloome8023/Al-Tebyan/wiki/Error-codes)
