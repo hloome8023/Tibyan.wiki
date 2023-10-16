@@ -19,7 +19,7 @@ No, the program supports Arabic language input only.
 
 Yes, you can click on the "Reject Correction" icon to disregard the suggested correction and you will get back to the main page.
 
-**Can the program help me identify incorrect words or sentences?**
+**Can the program help me identify() incorrect words or sentences?**
 
 Yes, the program provides a list of errors on the right side of the input text, indicating the specific incorrect word or sentence and the reason for the error.
 
