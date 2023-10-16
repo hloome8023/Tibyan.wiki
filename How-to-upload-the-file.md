@@ -26,4 +26,4 @@ The text in the file will appear on the screen with two options below to **corre
 
 # Next task
 
-[Click here to learn how to 
+[Click here to learn how to correct the text]
