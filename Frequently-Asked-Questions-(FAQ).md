@@ -9,11 +9,11 @@ No, the program only accepts text files and does not support uploading PDF files
 **Can I write the text instead of uploading it?**
 
 Yes, you can write the text directly into the program's input area.
-[For more details](mailto:)
+[For more details](mailto:https://github.com/hloome8023/Al-Tebyan/wiki/How-to-write-the-text)
 
 **Can I upload or write text in English?**
 
-No, the program currently supports Arabic language input only.
+No, the program supports Arabic language input only.
 
 **Can I reject the corrections suggested by the program?**
 
