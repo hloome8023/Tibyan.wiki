@@ -1,30 +1,34 @@
-هل يمكن رفع ملف بي دي اف ؟
-لا,لأن البرنامج يستقبل فقط ملفات بصيغة تكست
+**Can I upload a PDF file?**
 
-كيف يمكن للبرنامج رفع ملف بصيغة  تكست؟
+No, the program only accepts text files and does not support uploading PDF files.
 
-(انقرلمعرفة طريقة تحميل الملف )طريقة اللمتو
+**How can I upload a text file?**
 
-هل يمكنني كتابة النص يدويا بدلا من تحميله؟
-نعم,يمكنك برنامجنا  من كتابة النص يدويا
-(للمزيد من التفاصيل أنقر هنا)
+[Click to learn how to download the file](mailto:)
 
-هل يمكن تحميل أو كتابة النص باللغة الإنجليزية؟
-لا,تستطيع فقط تحميل أو كتابة النص باللغة العربية
+**Can I write the text instead of uploading it?**
 
-هل يمكن رفض التصحيح الذي اظهره البرنامج؟
-نعم,يمكنك الضغط على ايقونة رفض التصحيح والرجوع إلى الصفحة الرئسية
+Yes, you can write the text directly into the program's input area.
 
-هل البرنامج يمكنني من معرفة الكلمة,الجملة الخاطئة؟
-نعم,يمكنك برنامجنا من معرفة الخطأ من خلال خانة قائمة الأخطاء التي تظهر يمين النص الذي ادخلته يوجد فيه الجملة الخاطئة المدخلة والسبب
+**Can I upload or write text in English?**
 
-إذا لم يظهر لي اي خطأ هل يعني أن جملتي خالية من الأخطاء؟
-نعم أكيد جملتك صحيحة 
+No, the program currently supports Arabic language input only.
 
+**Can I reject the corrections suggested by the program?**
 
-هل يمكنني تعديل اسم الفايل حقي بعد التصحيح؟
-نعم ,بعد أن تنقر على تحميل الملف تظهر لك أيقونة غير وأكتب الاسم الذي تريد
+Yes, you can click on the "Reject Correction" icon to disregard the suggested correction and go back to the main page.
 
+**Can the program help me identify incorrect words or sentences?**
+
+Yes, the program provides a list of errors on the right side of the input text, indicating the specific incorrect word or sentence and the reason for the error.
+
+**If no errors are shown, does it mean my sentence is error-free?**
+
+Yes, if no errors are indicated, it suggests that your sentence is correct.
+
+**Can I edit the filename after the correction?**
+
+Yes, after clicking on the "Upload File" button, you can change the filename by clicking on the "Change Name" icon and entering the desired name.
 
 
 
