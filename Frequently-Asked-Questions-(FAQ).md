@@ -21,7 +21,7 @@ Yes, you can click on the "Reject Correction" icon to disregard the suggested co
 
 **Can the program help me identify() incorrect words or sentences?**
 
-Yes, the program provides a list of errors on the right side of the input text, indicating the specific incorrect word or sentence and the reason for the error.
+Yes, the program provides a list of errors on the right side of the input text, indicating the specific incorrect word or sentence and the reason for the error.(صورة للانترفيس)
 
 **If no errors are shown, does it mean my sentence is error-free?**
 
