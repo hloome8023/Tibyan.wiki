@@ -4,11 +4,12 @@ No, the program only accepts text files and does not support uploading PDF files
 
 **How can I upload a text file?**
 
-[Click to learn how to download the file](mailto:)
+[Click to learn how to download the file](mailto:https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
 
 **Can I write the text instead of uploading it?**
 
 Yes, you can write the text directly into the program's input area.
+[For more details](mailto:)
 
 **Can I upload or write text in English?**
 
@@ -29,6 +30,15 @@ Yes, if no errors are indicated, it suggests that your sentence is correct.
 **Can I edit the filename after the correction?**
 
 Yes, after clicking on the "Upload File" button, you can change the filename by clicking on the "Change Name" icon and entering the desired name.
+
+
+
+
+
+
+
+
+
 
 
 
