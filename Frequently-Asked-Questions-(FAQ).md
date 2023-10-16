@@ -4,12 +4,12 @@ No, the program only accepts text files and does not support uploading PDF files
 
 **How can I upload a text file?**
 
-[Click to learn how to download the file](mailto:https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
+[Click to learn how to download the file](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
 
 **Can I write the text instead of uploading it?**
 
 Yes, you can write the text directly into the program's input area.
-[For more details](mailto:https://github.com/hloome8023/Al-Tebyan/wiki/How-to-write-the-text)
+[For more details](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-write-the-text)
 
 **Can I upload or write text in English?**
 
