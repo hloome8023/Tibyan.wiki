@@ -25,12 +25,12 @@ Yes, the program provides a list of errors on the right side of the input text, 
 
 **If no errors are shown, does it mean my sentence is error-free?**
 
-Yes, if no errors are indicated, it suggests that your sentence is correct.
+Yes, if no errors are indicated, your sentence is correct.
 
 **Can I edit the filename after the correction?**
 
 Yes, after clicking on the "Upload File" button, you can change the filename by clicking on the "Change Name" icon and entering the desired name.
-
+(انترفيس)
 
 
 
