@@ -26,4 +26,4 @@ The text in the file will appear on the screen with two options below to **corre
 
 # Next task
 
-(how to upload ?)
+[Click here to learn how to 
