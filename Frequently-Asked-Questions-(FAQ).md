@@ -4,7 +4,7 @@ No, the program only accepts text files and does not support uploading PDF files
 
 **How can I upload a text file?**
 
-[Click to learn how to download the file](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
+[Click here to learn how to download the file](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
 
 **Can I write the text instead of uploading it?**
 
@@ -21,7 +21,7 @@ Yes, you can click on the "Reject Correction" icon to disregard the suggested co
 
 **Can the program help me identify() incorrect words or sentences?**
 
-Yes, the program provides a list of errors on the right side of the input text, indicating the specific incorrect word or sentence and the reason for the error.(صورة للانترفيس)
+Yes, the program provides a list of errors on the right side of the input text, indicating() the specific incorrect word or sentence and the reason for the error.(صورة للانترفيس)
 
 **If no errors are shown, does it mean my sentence is error-free?**
 
