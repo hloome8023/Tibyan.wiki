@@ -1,10 +1,7 @@
- ### What is the Tibyan
-___
-
- [Tibyan](https://github.com/hloome8023/Tibyan/wiki/Tibyan)
-
-___
+ <h1> What is the Tibyan<h1>
 
 
+ [Tibyan](https://github.com/hloome8023/Tibyan/wiki/Tibyan) 
 
-
+                       
+                                                                                
