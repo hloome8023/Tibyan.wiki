@@ -1,4 +1,4 @@
-## Table of contents
+
 
  | Topic | Page number |
  |:--    |          --:|
