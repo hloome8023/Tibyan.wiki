@@ -1,26 +1,22 @@
 # Summary
-   Tibyan is a program used to check and correct the grammatical and linguistic(لغوي) rules mistakes in written texts.
+  *Tibyan is a program used to check and correct the grammatical and linguistic(لغوي) rules mistakes in written texts.*
 
 # Detailed overview 
 
 ### About
-##### [description of the program](https://github.com/hloome8023/Al-Tebyan/wiki/description-of-the-program)
+##### [*description of the program*](https://github.com/hloome8023/Al-Tebyan/wiki/description-of-the-program)
 
 
 ### Start
-##### [How to upload the file](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
+##### [*How to upload the file*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
 
-##### [How to write the text](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-write-the-text)
+##### [*How to write the text*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-write-the-text)
 
-##### [How to correct the text](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-Correct-the-text)
+##### [*How to correct the text*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-Correct-the-text)
 
 
-### Save and close
-##### [How to download the corrected taxt](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-download-the-corrected-taxt)
-
-##### [How to restart](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-restart)
-
-##### [How to exit](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-exit)
+### Save 
+##### [*How to download the corrected text*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-download-the-corrected-taxt)
 
 
 ### Support
@@ -30,5 +26,13 @@
 
 
 
-# Examlpe
-  Screenshot (interfase)
+
+# Examlpe 
+ 
+**Screenshot**
+
+![image](https://github.com/hloome8023/Tibyan/assets/143805211/4cbba4f7-dc21-4e5b-8fb9-63ffa6c52ac2)
+
+
+
+
