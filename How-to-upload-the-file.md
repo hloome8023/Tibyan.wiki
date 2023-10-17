@@ -29,8 +29,7 @@ You want to correct a file that have the sentence (المعلمين....)
 
 2-choose testText.txt
 
-3-Click (**open**)
-
+3-Click (**open**), the sentence will display on the screen
 
 (functional duc?)
 
