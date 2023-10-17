@@ -10,6 +10,8 @@
 
 5-[How to write the text](https://github.com/hloome8023/Tibyan/wiki/How-to-write-the-text)
 
+6-[How to correct the text]()
+
 
 
 
