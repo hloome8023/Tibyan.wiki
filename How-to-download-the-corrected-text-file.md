@@ -4,11 +4,11 @@
 
 # Prerequisites
 
-* *You have started the Tibyan app*
+:purple_circle: *You have started the Tibyan app*
 
-* *You must be finished correcting the uploaded file or the written text*
+:purple_circle: *You must be finished correcting the uploaded file or the written text*
 
-* *You must accept the correctness*
+:purple_circle: *You must accept the correctness*
 
 # Steps
 
