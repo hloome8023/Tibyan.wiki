@@ -14,7 +14,7 @@
 
 ##### 7-[How to download the corrected text file](https://github.com/hloome8023/Tibyan/wiki/How-to-download-the-corrected-text-file)
 
-## Help
+## Support
  
 ##### 8-[Frequently Asked Questions (FAQ)](https://github.com/hloome8023/Tibyan/wiki/Frequently-Asked-Questions-(FAQ))            
 
