@@ -26,7 +26,9 @@ The text in the file will appear on the screen with two options below to **corre
 You want to correct a file that have the sentence (المعلمين....)
 
 1-Click (**upload file**)
+
 2-choose testText.txt
+
 3-Click (**open**)
 
 
