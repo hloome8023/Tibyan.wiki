@@ -1,6 +1,6 @@
 # Summary 
 
-You can upload a file, in this page you will find the steps to upload the file
+You can upload() a file, in this page you will find the steps to upload the file
 
 # Prerequisites
 
@@ -15,13 +15,21 @@ You can upload a file, in this page you will find the steps to upload the file
 
 2-A window that contains the files on your device will appear on the screen, choose the file you want to correct in txt format (صورة)
 
-3-Press (**open**) button (صورة)
+3-Click on (**open**) button (صورة)
 
 # Result
 
 The text in the file will appear on the screen with two options below to **correct the file** or **return to the home page**(انترفيس)
 
 # Example
+
+You want to correct a file that have the sentence (المعلمين....)
+
+1-Click (**upload file**)
+2-choose testText.txt
+3-Click (**open**)
+
+
 (functional duc?)
 
 # Next task
