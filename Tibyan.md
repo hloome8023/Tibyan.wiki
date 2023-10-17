@@ -31,8 +31,9 @@
  
 **Screenshot**
 
-![image](https://github.com/hloome8023/Tibyan/assets/143805211/4cbba4f7-dc21-4e5b-8fb9-63ffa6c52ac2)
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/4cbba4f7-dc21-4e5b-8fb9-63ffa6c52ac2.jpeg" width="300"> 
 
+>**This is the guide of Tibyan**
 
 
 
