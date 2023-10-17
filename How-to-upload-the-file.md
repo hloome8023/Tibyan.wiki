@@ -26,4 +26,4 @@ The text in the file will appear on the screen with two options below to **corre
 
 # Next task
 
-[Click here to learn how to correct the text]
+[Click here to learn how to correct the text](https://github.com/hloome8023/Tibyan/wiki/How-to-correct-the-text)
