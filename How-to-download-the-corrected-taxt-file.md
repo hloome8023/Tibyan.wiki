@@ -4,11 +4,11 @@ You can download the corrected text file, in this page you will find the steps t
 
 # Prerequisites
 
-*You hava Starded the Tabyan app
+* You hava Starded the Tabyan app
 
-*You must be finshed the  corricting the uploaded file or the written txt
+* You must be finshed the  corricting the uploaded file or the written txt
 
-*You must accept the correctness
+* You must accept the correctness
 
 # Steps
 
