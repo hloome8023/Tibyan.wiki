@@ -6,14 +6,14 @@ You can upload() a file, in this page you will find the steps to upload the file
 
 * You have started the Tibyan app
 
-* the file you want to upload must be in **txt** format
+* The file you want to upload must be in **txt** format
 
-* the text must be written in Arabic
+* The text must be written in Arabic
 
 # Steps
 1-Click on (**upload file**) button (صورة)
 
-2-A window that contains the files on your device will appear on the screen, choose the file you want to correct in txt format (صورة)
+2- A window that contains the files on your device will appear on the screen, choose the file you want to correct in txt format (صورة)
 
 3-Click on (**open**) button (صورة)
 
