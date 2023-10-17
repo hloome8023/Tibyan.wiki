@@ -12,7 +12,8 @@
 
 6-[How to correct the text](https://github.com/hloome8023/Tibyan/wiki/How-to-correct-the-text)
 
-7-[]()
+7-[How to download the corrected text file
+]()
 
                        
                                                                                 
