@@ -11,11 +11,11 @@ You can upload a file, in this page you will find the steps to upload the file
 * the text must be in  must be Written in Arabic
 
 # Steps
-1_ Click on (**upload file**) button (صورة)
+1-Click on (**upload file**) button (صورة)
 
-2_A window that contains the files on your device will appear on the screen, choose the file you want to correct in txt format
+2-A window that contains the files on your device will appear on the screen, choose the file you want to correct in txt format
 
-3_Press (**open**) button
+3-Press (**open**) button
 
 # Result
 
