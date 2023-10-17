@@ -21,7 +21,10 @@ Yes, you can click on the "Reject Correction" icon to disregard the suggested co
 
 **Can the program help me identify() incorrect words or sentences?**
 
-Yes, the program provides a list of errors on the right side of the input text, indicating() the specific incorrect word or sentence and the reason for the error.(صورة للانترفيس)
+Yes, the program provides a list of errors on the right side of the input text, indicating() the specific incorrect word or sentence and the reason for the error.
+![image](https://github.com/hloome8023/Tibyan/assets/143805211/c9cb021a-49fd-4759-adbb-1b54618b569f)
+
+
 
 **If no errors are shown, does it mean my sentence is error-free?**
 
@@ -31,6 +34,9 @@ Yes, if no errors are indicated, your sentence is correct.
 
 Yes, after clicking on the "Upload File" button, you can change the filename by clicking on the "Change Name" icon and entering the desired name.
 (انترفيس)
+
+
+
 
 
 
