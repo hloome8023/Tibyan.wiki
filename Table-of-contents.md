@@ -1,10 +1,12 @@
- # What is the Tibyan
+ ## What is the Tibyan
 
 2- [Tibyan](https://github.com/hloome8023/Tibyan/wiki/Tibyan)
 
 3- [Description of the program](https://github.com/hloome8023/Tibyan/wiki/Description-of-the-program)
 
- <h1>Features<h1>
+ ## Features
+
+4-[How to upload the file]()
 
 
                        
