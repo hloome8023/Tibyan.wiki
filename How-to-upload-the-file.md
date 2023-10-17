@@ -8,7 +8,7 @@ You can upload a file, in this page you will find the steps to upload the file
 
 * the file you want to upload must be in **txt** format
 
-* the text must be in  must be Written in Arabic
+* the text must be written in Arabic
 
 # Steps
 1-Click on (**upload file**) button (صورة)
