@@ -11,4 +11,4 @@ what is
 (functional duc?)
 
 # Next task
-how to upload ?
+[how to upload the file?](https://github.com/hloome8023/Tibyan/wiki/How-to-upload-the-file)
