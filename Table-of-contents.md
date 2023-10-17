@@ -18,5 +18,5 @@
  
 8-[Frequently Asked Questions (FAQ)](https://github.com/hloome8023/Tibyan/wiki/Frequently-Asked-Questions-(FAQ))            
 
-9-[]() 
+9-[Error codes]() 
                                                                                 
