@@ -4,7 +4,7 @@ You can upload a file, in this page you will find the steps to upload the file
 
 # Prerequisites
 
-* You have started the Tabyan app
+* You have started the Tibyan app
 
 * the file you want to upload must be in **txt** format
 
