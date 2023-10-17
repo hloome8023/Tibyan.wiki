@@ -6,9 +6,9 @@
 
  ## Features
 
-4-[How to upload the file](https://github.com/hloome8023/Tibyan/wiki/How-to-upload-the-file)
+ 4-[How to upload the file](https://github.com/hloome8023/Tibyan/wiki/How-to-upload-the-file)
 
-5-[How to write the text]()
+5-[How to write the text](https://github.com/hloome8023/Tibyan/wiki/How-to-write-the-text)
 
 
 
