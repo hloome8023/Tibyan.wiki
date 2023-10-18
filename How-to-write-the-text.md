@@ -8,6 +8,9 @@ You can write()a file, in this page you will find the steps to write the file
 :purple_circle: *The text must be written in Arabic*
 
 # Steps
+1-*Clicks on the type text button*
+
+2-*Type the text you want to correct*
 
 # Result
 
