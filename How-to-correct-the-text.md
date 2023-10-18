@@ -5,7 +5,9 @@
 # Prerequisites
 :purple_circle: *You have started the Tibyan app* 
 
-:purple_circle: *You must have uploaded a file or written the text*
+:purple_circle:
+
+:purple_circle: *You must have uploaded a file or wrote a text*
 
 
 
