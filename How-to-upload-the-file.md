@@ -1,6 +1,6 @@
 # Summary 
 
-*You can upload(يَظهر) a file, in this page you will find the steps to upload the file*
+*You can upload(رفّع) a file, in this page you will find the steps to upload the file*
 
 # Prerequisites
 
@@ -13,7 +13,7 @@
 # Steps
 1-*Click on (**upload file**) button* (صورة)
 
-2- *A window that contains the files on your device will appear on the screen, choose the file you want to correct in text format*(صورة)
+2- *A window that contains the files on your device will appear(يَظهر)on the screen, choose the file you want to correct in text format*(صورة)
 
 3-*Click on (**open**) button* (صورة)
 
