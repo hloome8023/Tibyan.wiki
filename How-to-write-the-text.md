@@ -24,4 +24,4 @@ You can write()a file, in this page you will find the steps to write the file
 
 # Next task
 
-(how to upload ?)
+[Clic](https://github.com/hloome8023/Tibyan/wiki/How-to-correct-the-text)
