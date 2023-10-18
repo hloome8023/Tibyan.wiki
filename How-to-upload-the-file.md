@@ -29,7 +29,7 @@
 
 2-*choose testText.txt*
 
-3-*Click (**open**),the sentence will shows on the screen*
+3-*Click (**open**), the sentence will show on the screen*
 
 (functional duc?)
 
