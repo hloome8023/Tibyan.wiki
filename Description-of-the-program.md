@@ -12,3 +12,4 @@ what is
 
 # Next task
 [Click here to learn how to upload the file?](https://github.com/hloome8023/Tibyan/wiki/How-to-upload-the-file)
+[Or click here write the text you want to correct]()
