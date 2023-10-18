@@ -1,5 +1,5 @@
 # Summary
-You can write()a file, in this page you will find the steps to write the file
+You can write a text, in this page you will find the steps to write the text
 
 # Prerequisites
 
