@@ -11,6 +11,9 @@
 
 # Steps
 
+1-Click on (**detect text**) button
+
+
 # Result
 
 # Example
