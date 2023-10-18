@@ -8,9 +8,9 @@ You can write()a file, in this page you will find the steps to write the file
 :purple_circle: *The text must be written in Arabic*
 
 # Steps
-1-*Clicks on the type text button*
+1-*Clicks on the (**type text**) button*
 
-2-*Type the text you want to correct*
+2-*Write the text you want to correct*
 
 # Result
 
@@ -18,7 +18,11 @@ The text you wrote will be shown on the screen with two options below to **corre
 
 # Example
 
+You want to write the sentence (المعلمين....)
 
+1-Click (**write text**)
+
+2-Write the sentence
 
 (functional duc?)
 
