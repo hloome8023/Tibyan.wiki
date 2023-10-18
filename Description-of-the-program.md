@@ -15,4 +15,4 @@ what is
 
 or
 
-[Click here to learn how to write the text you want to correct](https://github.com/hloome8023/Tibyan/wiki/How-to-write-the-text)
+[Click here to learn how to write the text](https://github.com/hloome8023/Tibyan/wiki/How-to-write-the-text)
