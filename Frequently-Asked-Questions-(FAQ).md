@@ -13,11 +13,11 @@ ____________
 _________________
 **Can I upload or write text in English?**
 
-*No, the program supports Arabic language input only.*
+*No, the program supports Arabic language input only.* (صورة)
 _______________
 **Can I refuse the corrections suggested by the program?**
 
-*Yes, you can click on the **"refuse correction"** icon to disregard the suggested correction and you will get back to the main page.*
+*Yes, you can click on the **"refuse correction"** icon to ignore the suggested correction and you will get back to the main page.*
 __________________
 **Can the program help me locate incorrect words or sentences?**
 
