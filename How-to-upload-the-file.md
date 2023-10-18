@@ -23,7 +23,7 @@
 
 # Example
 
-*You want to correct a file that has the sentence* (المعلمين....)
+*You want to upload a file that has the sentence* (المعلمين....)
 
 1-*Click*(**upload file**)
 
