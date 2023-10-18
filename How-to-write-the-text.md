@@ -14,6 +14,8 @@ You can write()a file, in this page you will find the steps to write the file
 
 # Result
 
+The text you wrote will be showen on the screen with two options below to **correct the file** or **return to the home page**(انترفيس)
+
 # Example
 
 
