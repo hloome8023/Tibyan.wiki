@@ -8,7 +8,7 @@ You can write a text, in this page you will find the steps to write the text
 :purple_circle: *The text must be written in Arabic*
 
 # Steps
-1-*Clicks on the (**type text**) button*
+1-*Clicks on the (**write text**) button*
 
 2-*Write the text you want to correct*
 
