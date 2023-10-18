@@ -27,9 +27,9 @@
 
 1-*Click*(**upload file**)
 
-2-*choose testText.text*
+2-*choose testText.txt*
 
-3-*Click (**open**), the sentence will display on the screen*
+3-*Click (**open**),the sentence will shows on the screen*
 
 (functional duc?)
 
