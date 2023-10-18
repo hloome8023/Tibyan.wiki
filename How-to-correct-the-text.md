@@ -1,8 +1,13 @@
 # Summary
 
-*You can correct a file, On this page you will find the steps to correct the file*
+*You can correct a file or text, On this page you will find the steps to correct the file*
 
 # Prerequisites
+:purple_circle: *You must have uploaded a file or written the text*
+
+:purple_circle: *
+
+:purple_circle:
 
 # Steps
 
