@@ -13,5 +13,6 @@ what is
 # Next task
 [Click here to learn how to upload the file](https://github.com/hloome8023/Tibyan/wiki/How-to-upload-the-file)
 
+or
 
-[Or click here to learn how to write the text you want to correct](https://github.com/hloome8023/Tibyan/wiki/How-to-write-the-text)
+[Click here to learn how to write the text you want to correct](https://github.com/hloome8023/Tibyan/wiki/How-to-write-the-text)
