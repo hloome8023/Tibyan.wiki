@@ -6,7 +6,7 @@
 
 :purple_circle: *You have started the Tibyan app*
 
-:purple_circle: *The file you want to upload must be in **text** format*
+:purple_circle: *The file you want to upload must be in **txt** format*
 
 :purple_circle: *The text must be written in Arabic*
 
