@@ -1,6 +1,6 @@
 # Summary 
 
-*You can upload() a file, in this page you will find the steps to upload the file*
+*You can upload(يَظهر) a file, in this page you will find the steps to upload the file*
 
 # Prerequisites
 
