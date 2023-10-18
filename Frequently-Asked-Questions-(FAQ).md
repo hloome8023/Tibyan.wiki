@@ -17,7 +17,7 @@ _________________
 _______________
 **Can I refuse the corrections suggested by the program?**
 
-*Yes, you can click on the **"refuse correction"** icon to ignore the suggested correction and you will get back to the main page.* (صورة)
+*Yes, you can click on the (**refuse correction**) button to ignore the suggested correction and you will get back to the main page.* (صورة)
 __________________
 **Can the program help me locate incorrect words or sentences?**
 
@@ -32,9 +32,9 @@ __________________
 
 
 
-**If no errors are shown, does it mean my sentence is error-free?**
+**If no errors are shown, does it mean my sentence is correct?**
 
-*Yes, if no errors are indicated, your sentence is correct.*
+*Yes, if no errors are indicated, your sentence is error-free(خالية من الاخطاء)*
 ________________
 **Can I edit the filename after the correction?**
 
