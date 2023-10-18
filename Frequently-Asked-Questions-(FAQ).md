@@ -15,9 +15,9 @@ _________________
 
 *No, the program supports Arabic language input only.*
 _______________
-**Can I reject the corrections suggested by the program?**
+**Can I refuse the corrections suggested by the program?**
 
-*Yes, you can click on the **"Correction Disapproval"** icon to disregard the suggested correction and you will get back to the main page.*
+*Yes, you can click on the **"refuse correction"** icon to disregard the suggested correction and you will get back to the main page.*
 __________________
 **Can the program help me locate incorrect words or sentences?**
 
