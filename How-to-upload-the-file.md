@@ -1,6 +1,6 @@
 # Summary 
 
-*You can upload(رفّع) a file, in this page you will find the steps to upload the file*
+*You can upload(رفع) a file, On this page you will find the steps to upload the file*
 
 # Prerequisites
 
