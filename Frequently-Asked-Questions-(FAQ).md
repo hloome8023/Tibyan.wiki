@@ -38,13 +38,12 @@ __________________
 ________________
 **Can I edit the filename after the correction?**
 
-*Yes, after clicking on the **"Upload File"** button, you can change the filename by clicking on the **"Save As"** icon and entering the desired name.*
+*Yes, after clicking on the **" Upload File"** button, you can change the filename by typing the name that you want on the **"Save As"** box*
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/d836d531-7ddb-412e-b18c-294d459f1654.jpeg" width="300"> 
 
->**This image shows the icon for changing the file name in the **'Save As'** field.**
 
-
+>***The image shows the box where you can change the filename in the **' Save As** field.***
 
 
 
