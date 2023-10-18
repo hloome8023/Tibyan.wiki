@@ -11,7 +11,7 @@ what is
 (functional duc?)
 
 # Next task
-[Click here to learn how to upload the file?](https://github.com/hloome8023/Tibyan/wiki/How-to-upload-the-file)
+[Click here to learn how to upload the file](https://github.com/hloome8023/Tibyan/wiki/How-to-upload-the-file)
 
 
-[Or click here to write the text you want to correct](https://github.com/hloome8023/Tibyan/wiki/How-to-write-the-text)
+[Or click here to learn how to write the text you want to correct](https://github.com/hloome8023/Tibyan/wiki/How-to-write-the-text)
