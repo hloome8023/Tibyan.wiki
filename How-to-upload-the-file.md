@@ -8,7 +8,7 @@
 
 :purple_circle: *The file you want to upload must be in **txt** format*
 
-:purple_circle: *The text must be written in Arabic*
+:purple_circle: *The text on the file must be written in Arabic*
 
 # Steps
 1-*Click on (**upload file**) button* (صورة)
