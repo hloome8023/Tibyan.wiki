@@ -21,12 +21,7 @@ The mistakes in the text will show on the screen(صورة)
 You want to correct the sentence (المعلمين....)
 
 1-Click (**detect text**)
-2-Select () 
-
-
+2-Select (الكلمة الخاطئة: المعلمين) from the list of corrections
+3-Click (**accept correction**)
 
 (functional duc?)
-
-# Next task
-
-(how to upload ?)
