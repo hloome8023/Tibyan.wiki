@@ -5,7 +5,7 @@
 # Prerequisites
 :purple_circle: You have started the Tibyan app
 
-:purple_circle: You must have uploaded a file or written a text 
+:purple_circle: You must have uploaded a file or written a text in Arabic
 
 # Steps
 
