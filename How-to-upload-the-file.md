@@ -13,7 +13,7 @@
 # Steps
 1-*Click on (**upload file**) button* (صورة)
 
-2- *A window that contains the files on your device will appear(يَظهر)on the screen, choose the file you want to correct in text format*(صورة)
+2-Choose the file you want to correct in text format*(صورة)
 
 3-*Click on (**open**) button* (صورة)
 
