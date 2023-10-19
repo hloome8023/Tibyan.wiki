@@ -11,7 +11,9 @@
 
 1-Click on (**detect text**) button
 
+
 2-Select the correction() from the list of corrections
+
 
 3-Click on (**accept correction**) button
 
@@ -24,7 +26,9 @@ You want to correct the sentence (المعلمين....)
 
 1-Click (**detect text**)
 
+
 2-Select (الكلمة الخاطئة: المعلمين) from the list of corrections
+
 
 3-Click (**accept correction**)
 
