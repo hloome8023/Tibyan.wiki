@@ -5,14 +5,13 @@
 # Prerequisites
 :purple_circle: You have started the Tibyan app
 
-:purple_circle: You must have uploaded a file or wrote a text
-
-:purple_circle: The text must be in Arabic
+:purple_circle: You must have uploaded a file or written a text 
 
 # Steps
 
 1-Click on (**detect text**) button
-
+2-Select the correction() from the list of corrections
+3-Click on (**accept correction**) button
 
 # Result
 The mistakes in the text will show on the screen(صورة)
@@ -22,7 +21,7 @@ The mistakes in the text will show on the screen(صورة)
 You want to correct the sentence (المعلمين....)
 
 1-Click (**detect text**)
-
+2-Select () 
 
 
 
