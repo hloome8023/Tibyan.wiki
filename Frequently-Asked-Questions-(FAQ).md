@@ -4,7 +4,7 @@
 ____________________
 **How can I upload a text file?**
 
-[*Click here to learn how to download the file*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
+[*Click here to learn how to upload the file*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
 ____________
 **Can I write the text instead of uploading it?**
 
