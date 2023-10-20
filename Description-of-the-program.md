@@ -1,7 +1,6 @@
 # Summary
 
-*The program performs a quick and efficient correction of texts, identifying spelling and grammatical errors such as misspelt (خاطئ املائيا) words or incoherent(الغير مفهومة) sentences.
-The program also analyzes the context and grammatical rules to provide accurate text corrections and mention the errors that have been corrected, to help you improve the sentence structure.*
+حتلقى ايش هو البرنامج والفيتشرز حقته 
 
 
 # Detailed overview
