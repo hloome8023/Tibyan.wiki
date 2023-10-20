@@ -18,7 +18,8 @@ or did not write text
 You must upload a non-empty(غير فارغ) file or write a text, otherwise that will cause you an empty text field error.
 ___
 
-:purple_circle: **الرجاء ادخال النص** (You chose a file format other than **.txt**)
+:purple_circle: **الرجاء ادخال النص** (empty text field error)
+You chose a file format other than **.txt**ز
 
 The chosen file should be in the correct format **.txt**, Otherwise that may cause you an **empty text field** error.
 
