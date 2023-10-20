@@ -1,6 +1,6 @@
 **Can I upload a PDF file?**
 
-*No, the program only accepts text files and does not support uploading PDF files.*
+*No, the program only accepts files with **txt** format and does not support uploading PDF files or any other type.*
 ____________________
 **How can I upload a text file?**
 
