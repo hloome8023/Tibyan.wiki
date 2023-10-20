@@ -1,4 +1,8 @@
 # Sammry
+Tibyan is a tool to detect and correct Dual and Plural in Arabic sentences, and detecting Arabic syntactical mistakes
+
+
+# Information about Tibyan
 Tibyan detecting Arabic 
 syntactical mistakes using the support vector machine (SVM) algorithm as well as correcting 
 each mistake. And analyzes each sentence in the text, using Stanford CoreNLP morphological analyzer in order to detect the syntactical mistakes using the Machine-learning approach and then correct the syntactical mistakes.
