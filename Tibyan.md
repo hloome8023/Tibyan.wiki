@@ -1,5 +1,5 @@
 # Summary
-  *Tibyan is a program used to check and correct the grammatical and linguistic(لغوي) rules mistakes in written texts.*
+حتلقى التاسكز اللي التبيان يسويها
 
 # Detailed overview 
 
