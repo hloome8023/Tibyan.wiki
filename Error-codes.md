@@ -26,6 +26,6 @@ The chosen file should be in the correct format **.txt**, Otherwise that may cau
 ___
 :purple_circle: **الرجاء ادخال النص باللغة العربية** (Non-Arabic text error)
 
-The content of the uploaded file and written text must be in Arabic, otherwise that will cause you a **Non-Arabic text** error. 
+The content of the uploaded file and the written text must be in Arabic, otherwise that will cause you a **Non-Arabic text** error. 
 
  
