@@ -19,6 +19,7 @@ You must upload a non-empty(غير فارغ) file or write a text, otherwise tha
 ___
 
 :purple_circle: **الرجاء ادخال النص** (empty text field error)
+
 You chose a file format other than **.txt**.
 
 The chosen file should be in the correct format **.txt**, Otherwise that may cause you an **empty text field** error.
@@ -26,6 +27,8 @@ The chosen file should be in the correct format **.txt**, Otherwise that may cau
 ___
 :purple_circle: **الرجاء ادخال النص باللغة العربية** (Non-Arabic text error)
 
-The content of the uploaded file and the written text must be in Arabic, otherwise that will cause you a **Non-Arabic text** error. 
+The text is not in Arabic
+
+The content of the uploaded file or the written text must be in Arabic, otherwise that will cause you a **Non-Arabic text** error. 
 
  
