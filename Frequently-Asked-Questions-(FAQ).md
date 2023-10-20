@@ -1,7 +1,3 @@
-samry
-
-
-
 
 
 **Can I upload a PDF file?**
