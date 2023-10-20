@@ -16,7 +16,7 @@ or did not upload a file
 or did not write text
 
 You must upload a non-empty(غير فارغ) file or write a text, otherwise that will cause you an empty text field error.
-__
+___
 
 :purple_circle: **الرجاء ادخال النص** (You chose a file format other than **.txt**)
 
