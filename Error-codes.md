@@ -27,17 +27,4 @@ ___
 
 The content of the uploaded file must be written in Arabic, otherwise that will cause you a **Non-Arabic text** error. 
 
-
-
-
-
-
-
-
-
-النص فاضي 
-
-
-النص باللغة الانجليزية
-
-الفايل 
+ 
