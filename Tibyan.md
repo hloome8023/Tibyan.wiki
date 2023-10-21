@@ -1,13 +1,13 @@
 # Summary
-حتلقى التاسكز اللي التبيان يسويها
-
+Here you will find an overview of the features of the Tibyan.
+ 
 # Detailed overview 
 
 ### About
 ##### [*description of the program*](https://github.com/hloome8023/Al-Tebyan/wiki/description-of-the-program)
 
 
-### Start
+### Enter the text start correcting
 ##### [*How to upload the file*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
 
 ##### [*How to write the text*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-write-the-text)
@@ -16,7 +16,7 @@
 
 
 ### Save 
-##### [*How to download the corrected text*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-download-the-corrected-taxt)
+##### [*How to download the corrected text file*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-download-the-corrected-taxt-file)
 
 
 ### Support
