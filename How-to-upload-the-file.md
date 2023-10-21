@@ -16,7 +16,7 @@
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/7871afb6-364c-4d86-8bf4-2946667821cb" width="300"> 
 
->****
+>**Step 1**
 
 
 
@@ -24,7 +24,7 @@
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/7281decb-4ad2-4367-8ea8-4fa0c2aba271" width="300"> 
 
->****
+>**Step 2**
 
 
 
@@ -32,7 +32,7 @@
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/eb104357-fb78-432b-a357-12b336968de0" width="300"> 
 
->****
+>**Step 3**
 
 # Result
 
@@ -40,7 +40,7 @@ The text in the file will appear on the screen with two options below to **corre
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/81646747-7d6c-4ab6-9143-9a68f86e265a" width="300"> 
 
->****
+>**Result**
 
 # Example
 
@@ -51,21 +51,21 @@ You want to upload a file named **testText.txt** that contains the text: (الم
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/7871afb6-364c-4d86-8bf4-2946667821cb" width="300"> 
 
->****
+>**Step 1**
 ![image]()
 
 2-Select(حدد) **testText.txt**
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/eb242b29-9754-4cfe-a01f-4644f177ba92" width="300"> 
 
->****
+>**Step 2**
 
 
 3-Click (**open**), then the sentence will display on the screen
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/8758a08c-4b63-458e-8c20-4f5dd1b0d290" width="300"> 
 
->****
+>**Step 3**
 
 # Next task
 
