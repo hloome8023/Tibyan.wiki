@@ -29,12 +29,12 @@ each mistake. And analyzes each sentence in the text, using Stanford CoreNLP mor
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/077cb31b-fcb1-4cac-90d6-2a089f5c077b" width="180"> | d gggggggggggggggggggggdd | 
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/7468b7a6-705c-420f-9c40-4a1a72eb8403" width="180"> | ssjjjvgggggggggggjjjdd |
 
-| Detect the text | Usage |
+| To start correcting | Usage |
 |---------|-------|
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/c4d73f49-a3e1-4825-b6e1-088457e9fc37" width="220">|ff|
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/1ddb78ab-9408-458f-8d64-d5b6b467a449" width="220">|f|
 
-| Accept corritions | Usage |
+| corritions | Usage |
 |---------|-------|
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/22c16214-cc4b-461c-b40b-aeff32324ae1" width="250">|f|
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/33304f49-be16-4105-bbc7-f1c6c0c026cb" width="250">|ff|
