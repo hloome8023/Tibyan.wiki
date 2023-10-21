@@ -12,7 +12,7 @@ Tibyan analyzes(يحلل) each sentence in the text, using **Stanford CoreNLP mo
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=U04ci1w1oCc">
-<img src="https://img.youtube.com/vi/U04ci1w1oCc/0.jpg" style="width:100%;">
+<img src="https://img.youtube.com/vi/U04ci1w1oCc/0.jpg" style="width:50%;">
 </a> </div>
 
 
