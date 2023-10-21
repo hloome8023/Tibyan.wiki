@@ -36,7 +36,7 @@
 
 # Result
 
-The text in the file will appear on the screen with two options below to **correct the file** or **return to the previous page* (انترفيس)
+The text in the file will appear on the screen with two options below to **correct the file** or **return to the previous page* 
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/81646747-7d6c-4ab6-9143-9a68f86e265a" width="300"> 
 
