@@ -10,7 +10,7 @@ You can write a text, On this page you will find the steps to write a text to be
 # Steps
 1-Clicks on the (***write text***) button (صوره)
 
-2-Write the text you want to correct (صوره)
+2-Write the text you want to correct in the input area(مساحة الإدخال). (صوره)
 
 # Result
 
