@@ -36,7 +36,7 @@
 >****
 
 # Result
-![image](https://github.com/hloome8023/Tibyan/assets/143805211/302c8f9e-838e-41b4-8878-1bc2f18ab2ca)
+![image](https://github.com/hloome8023/Tibyan/assets/143805211/81646747-7d6c-4ab6-9143-9a68f86e265a)
 
 The text in the file will appear on the screen with two options below to **correct the file** or **return to the previous page* (انترفيس)
 
