@@ -15,6 +15,13 @@ Tibyan analyzes(يحلل) each sentence in the text, using **Stanford CoreNLP mo
 </a> </div>
 
 
+
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/d551d8db-83ac-42b2-8d2e-2085dea8a1e0" width="300"> 
+
+>** Simplify the order of tasks **
+
+
+
 # Uses of buttons
 
 | Tibyan guides | Usage |
@@ -46,24 +53,6 @@ Tibyan analyzes(يحلل) each sentence in the text, using **Stanford CoreNLP mo
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/0f50aaa1-a65b-4a68-9adf-03a8100d9bcb" width="180"> | To complete the download after specifying(تحديد) the name and location of the corrected text file |
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/54b6cb1c-1cfd-4c85-8adb-538f17c7e209" width="180">| To cancel(الغاء) the process(العملية) |
 
-
-
-
-      
-
-
-
-
-
-
-
-
-
-
-
-
-
-سمارت ارت لربط الازرار**
 
 
 
