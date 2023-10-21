@@ -35,7 +35,7 @@ You can download(تنزيل) the corrected(المصحح) text file, on this page
 
 >**Step 3**
 
-4-Click on (**Save***) button
+4-Click on (**Save**) button
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/b2c0ba90-aec2-4613-8347-077dc06384fc" width="300"> 
 
