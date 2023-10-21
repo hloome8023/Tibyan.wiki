@@ -19,7 +19,7 @@
 
 # Result
 
-The text in the file will appear on the screen with two options below to **correct the file** or **return to the home page (انترفيس)
+The text in the file will appear on the screen with two options below to **correct the file** or **return to the previous page* (انترفيس)
 
 # Example
 
