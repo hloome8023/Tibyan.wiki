@@ -3,7 +3,7 @@ Here you will find an overview of the features of the Tibyan.
  
 # Detailed overview 
 
-### About
+### About Tibyan
 ##### [*description of the program*](https://github.com/hloome8023/Al-Tebyan/wiki/description-of-the-program)
 
 
@@ -15,7 +15,7 @@ Here you will find an overview of the features of the Tibyan.
 ##### [*How to correct the text*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-Correct-the-text)
 
 
-### Save 
+### Save the corrected text
 ##### [*How to download the corrected text*](https://github.com/hloome8023/Tibyan/wiki/How-to-download-the-corrected-text)
 
 
