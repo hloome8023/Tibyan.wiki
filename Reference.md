@@ -2,7 +2,7 @@
 
 
 # What is Tibyan
-Tibyan is a tool to detect and correct Dual, Plural and syntactical mistakes in Arabic sentences.
+Tibyan is a tool to detect and correct Dual(), Plural() and syntactical mistakes in Arabic sentences.
 
 # Necessary background information about Tibyan
 Tibyan detecting Arabic syntactical mistakes using the support vector machine (SVM) algorithm as well as correcting 
