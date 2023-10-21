@@ -29,7 +29,6 @@ ___
 
 # Examlpe 
  
-**Screenshot**
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/e24385d0-ba01-493e-b2c6-9caa9cb072b2" width="300"> 
 
