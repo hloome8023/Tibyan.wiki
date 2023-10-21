@@ -1,5 +1,5 @@
 # Sammry
-
+Here you will find an explanation of how the Tibyan works, in addition to the order of tasks and the uses of the Tibyan buttons
 
 # What is Tibyan
 Tibyan is a tool to detect(تدقيق) and correct Dual(مثنى), Plural(جمع) and syntactical mistakes(اخطاء نحوية) in Arabic sentences.
