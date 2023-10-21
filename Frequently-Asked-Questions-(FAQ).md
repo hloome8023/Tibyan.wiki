@@ -17,15 +17,19 @@ _________________
 
 *No, the program supports Arabic language input only.*
 _______________
-**Can I refuse the corrections suggested by the program?**
+**Can I reject the corrections suggested by the program?**
 
-*Yes, you can click on the (**refuse correction**) button to ignore the suggested correction and you will get back to the main page.* (صورة)
+*Yes, you can click on the (**reject correction**) button to ignore the suggested correction and you will get back to the main page.* 
+
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/723656e8-b14f-4200-b007-5891af3c688c.jpeg" width="300"> 
+
+
 __________________
 **Can the program help me locate incorrect words or sentences?**
 
 *Yes, the program provides a list of errors on the right side of the input text, there is an incorrect word or sentence and the reason for the error.*
 
-<img src="https://github.com/hloome8023/Tibyan/assets/143805211/c9cb021a-49fd-4759-adbb-1b54618b569f.jpeg" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/2eddc05c-43c1-469d-ac43-730081251435.jpeg" width="300"> 
 
  >**This image shows you where the error is in the sentence and the reason.**
 
@@ -42,7 +46,7 @@ ________________
 
 *Yes, after clicking on the **" Upload File"** button, you can change the filename by typing the name that you want on the **"Save As"** box*
 
-<img src="https://github.com/hloome8023/Tibyan/assets/143805211/d836d531-7ddb-412e-b18c-294d459f1654.jpeg" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/fb455e04-9b56-43ba-9ecd-7bd9fdfe12cc.jpeg" width="300"> 
 
 
 >***The image shows the box where you can change the filename in the **' Save As** field.***
