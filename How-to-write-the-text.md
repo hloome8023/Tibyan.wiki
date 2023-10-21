@@ -19,6 +19,7 @@ You can write a text, On this page you will find the steps to write a text to be
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/e1470a78-4c79-466f-850c-794196392afc.jpeg" width="300"> (خطأ)
 
+>**The screen
 
 
 # Example
