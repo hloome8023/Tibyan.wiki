@@ -1,6 +1,6 @@
 # Summary
 
-You can download(تنزيل) the corrected(المصحح) text file, on this page you will find the steps to download the corrected text file*
+You can download(تنزيل) the corrected(المصحح) text file, on this page you will find the steps to download the corrected text file
 
 # Prerequisites
 
@@ -71,7 +71,7 @@ You want to save your corrected file with the name **correted_file** on the **Di
 >**Step 3**
 
 
-4-Click (**Save***)
+4-Click (**Save**)
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/ce6da29a-4083-4093-a7ee-c4157dd1f0a6" width="300"> 
 
