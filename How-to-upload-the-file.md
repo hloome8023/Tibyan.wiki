@@ -52,7 +52,7 @@ You want to upload a file named **testText.txt** that contains the text: (الم
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/7871afb6-364c-4d86-8bf4-2946667821cb" width="300"> 
 
 >**Step 1**
-![image]()
+
 
 2-Select(حدد) **testText.txt**
 
