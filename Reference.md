@@ -5,16 +5,16 @@
 Tibyan is a tool to detect(تدقيق) and correct Dual(مثنى), Plural(جمع) and syntactical mistakes(اخطاء نحوية) in Arabic sentences.
 
 # Necessary background information about Tibyan
-Tibyan analyzes(يحلل) each sentence in the text, using **Stanford CoreNLP morphological analyzer**(). As well as detecting Arabic syntactical mistakes using the **support vector machine (SVM) algorithm**(), and **Machine-learning approach**() and then correct the syntactical mistakes.(تعريف لكل شي هنا)
+Tibyan analyzes(يحلل) each sentence in the text, using **Stanford CoreNLP morphological analyzer**(وهو مجموعة واسعة من أدوات التحليل النحوي). As well as detecting Arabic syntactical mistakes using the **support vector machine (SVM) algorithm**( احدى خوارزميات التعلم الموجّه في تعلم الآلة، وتستعمل لكلٍ من مهام التصنيف والأنحدار ), and **Machine-learning approach**(هو أحد فروع الذكاء الاصطناعي التي تهتم بتصميم وتطوير خوارزميات وتقنيات تسمح للحواسيب بامتلاك خاصية التعلم) and then correct the syntactical mistakes.
 
-# (مهمة تصحيح النص في تبيان)
+#(Explain correcting texts in Tibyan)
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=ktMWzBpjAT8">
 <img src="https://img.youtube.com/vi/ktMWzBpjAT8/0.jpg" style="width:50%;">
 </a> </div>
 
-# شرح الازرار
+# Uses of buttons
 
 | Tibyan guides | Usage |
 |---------|-------|
