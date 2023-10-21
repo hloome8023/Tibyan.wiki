@@ -7,7 +7,7 @@ Tibyan is a tool to detect(تدقيق) and correct Dual(مثنى), Plural(جمع
 # Necessary background information about Tibyan
 Tibyan analyzes(يحلل) each sentence in the text, using **Stanford CoreNLP morphological analyzer**(وهو مجموعة واسعة من أدوات التحليل النحوي). As well as detecting Arabic syntactical mistakes using the **support vector machine (SVM) algorithm**( احدى خوارزميات التعلم الموجّه في تعلم الآلة، وتستعمل لكلٍ من مهام التصنيف والأنحدار ), and **Machine-learning approach**(هو أحد فروع الذكاء الاصطناعي التي تهتم بتصميم وتطوير خوارزميات وتقنيات تسمح للحواسيب بامتلاك خاصية التعلم) and then correct the syntactical mistakes.
 
-#(Explain correcting texts in Tibyan)
+#(Video to explain correcting texts in Tibyan)
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=ktMWzBpjAT8">
@@ -18,7 +18,7 @@ Tibyan analyzes(يحلل) each sentence in the text, using **Stanford CoreNLP mo
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/d551d8db-83ac-42b2-8d2e-2085dea8a1e0" width="300"> 
 
->**Simplify(تبسيط) the order of tasks**
+>**SmartArt to simplify(تبسيط) the order of tasks**
 
 
 
