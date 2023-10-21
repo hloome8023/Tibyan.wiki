@@ -2,7 +2,9 @@
 
 **Can I upload a PDF file?**
 
-*Yes you can, but that may cause you an empty text field error!* [*Click here for more details*](https://github.com/hloome8023/Tibyan/wiki/Error-codes)
+*Yes you can, but that may cause you an empty text field error!*
+
+[*Click here for more details*](https://github.com/hloome8023/Tibyan/wiki/Error-codes)
 ____________________
 **How can I upload a text file?**
 
