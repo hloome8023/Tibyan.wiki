@@ -44,7 +44,7 @@ each mistake. And analyzes each sentence in the text, using Stanford CoreNLP mor
 |---------|-------|
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/7c1e2c58-ef5e-4255-99c2-3a0c26434a59" width="220">| To download the corrected text file |
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/0f50aaa1-a65b-4a68-9adf-03a8100d9bcb" width="180"> | To complete the download after specifying(تحديد) the name and location of the corrected text file |
-|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/54b6cb1c-1cfd-4c85-8adb-538f17c7e209" width="180">| To cancel the |
+|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/54b6cb1c-1cfd-4c85-8adb-538f17c7e209" width="180">| To cancel(الغاء) the process(العملية) |
 
 
 
