@@ -16,7 +16,7 @@ Here you will find an overview of the features of the Tibyan.
 
 
 ### Save 
-##### [*How to download the corrected text file*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-download-the-corrected-taxt-file)
+##### [*How to download the corrected text*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-download-the-corrected-taxt)
 
 
 ### Support
