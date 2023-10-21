@@ -33,9 +33,10 @@ __________________
 
 *Yes, Tibyan provides(يقدم) a list of mistakes on the right side of the text, the incorrect word or sentence and the reason.*
 
-<img src="https://github.com/hloome8023/Tibyan/assets/143805211/2eddc05c-43c1-469d-ac43-730081251435.jpeg" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/0e2653cb-59dd-435d-8eb0-c6f235c1c5bb" width="300"> 
 
  >**This image shows where the mistakes is in the sentence and the reason.**
+
 
 
 __________________
@@ -46,7 +47,7 @@ __________________
 
 *Yes, if no mistakes are displayed, your text is free of mistakes(خالي من الاخطاء)*
 
-<img src="https://github.com/hloome8023/Tibyan/assets/143805211/0f119059-9b42-47f7-b2a3-8b1e92da84a9f.jpeg" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/3674ce6e-c84a-4c04-89a3-e3e42f9fb4e9" width="300"> 
 
 
 ________________
