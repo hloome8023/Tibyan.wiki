@@ -3,9 +3,9 @@ You can write a text, On this page you will find the steps to write a text to be
 
 # Prerequisites
 
-:purple_circle: You have started Tibyan
+:purple_circle: *You have started Tibyan*
 
-:purple_circle: The text must be written in Arabic
+:purple_circle: *The text must be written in Arabic*
 
 # Steps
 1-Clicks on the (***write text***) button (صوره)
