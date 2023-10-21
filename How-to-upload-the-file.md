@@ -4,7 +4,7 @@
 
 # Prerequisites
 
-:purple_circle: You have started the Tibyan app
+:purple_circle: You have started Tibyan
 
 :purple_circle: The file you want to upload should be in **.txt** format
 
