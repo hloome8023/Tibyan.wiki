@@ -11,8 +11,9 @@ Here you will find an overview of the characteristics(صفات) of the Tibyan.
 >**Explains what is the characteristics of Tibyan and what it is not**
 
 # Example
-(functional d
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/0fc5f37c-bea0-46f4-ad9c-89b2507c8c9b" width="300"> 
 
+>**The Tibyan main page icons**
 
 # Next task
 [*Click here to learn how to upload the file*](https://github.com/hloome8023/Tibyan/wiki/How-to-upload-the-file)
