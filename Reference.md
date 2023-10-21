@@ -18,7 +18,7 @@ Tibyan analyzes(يحلل) each sentence in the text, using **Stanford CoreNLP mo
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/d551d8db-83ac-42b2-8d2e-2085dea8a1e0" width="300"> 
 
->**Simplify the order of tasks**
+>**Simplify(تبسيط) the order of tasks**
 
 
 
