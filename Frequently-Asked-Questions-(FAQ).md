@@ -2,7 +2,7 @@
 
 **Can I upload a PDF file?**
 
-*Yes you can, but that may cause you an empty text field error!*
+*Yes you can, but that may cause you an empty text field error!* [*Click here for more details*](https://github.com/hloome8023/Tibyan/wiki/Error-codes)
 ____________________
 **How can I upload a text file?**
 
@@ -10,16 +10,17 @@ ____________________
 ____________
 **Can I write the text instead of uploading it?**
 
-*Yes, you can write the text directly into the program's input area.*
+*Yes, you can write the text directly(مباشرة) into the program's input area(مساحة الإدخال).*
+
 [*Click here for more details*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-write-the-text)
 _________________
 **Can I upload or write text in English?**
 
 *No, the program supports Arabic language input only.*
 _______________
-**Can I reject the corrections suggested by the program?**
+**Can I reject(رفض) the corrections suggested(المقترح) by the program?**
 
-*Yes, you can click on the (**reject correction**) button to ignore the suggested correction and you will get back to the main page.* 
+*Yes you can, click on the (**reject correction**) button to ignore(تجاهل) the suggested correction and you will get back to the main page.* 
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/723656e8-b14f-4200-b007-5891af3c688c.jpeg" width="300"> 
 
@@ -38,29 +39,23 @@ __________________
 
 
 
-**If no errors are shown, does it mean my sentence is correct?**
+**If no mistakes are displayed, does it mean my text is correct?**
 
-*Yes, if no errors are indicated, your sentence is error-free(خالية من الاخطاء)*
+*Yes, if no mistakes are displayed, your text is free of mistakes(خالي من الاخطاء)*
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/0f119059-9b42-47f7-b2a3-8b1e92da84a9f.jpeg" width="300"> 
 
 
 ________________
-**Can I edit the filename after the correction?**
+**Can I change the filename after the correction before downloading it?**
 
-*Yes, after clicking on the **" Upload File"** button, you can change the filename by typing the name that you want on the **"Save As"** box*
+*Yes, you can change the filename by writing the new name that you want in the **Save As** box
 
-<img src="https://github.com/hloome8023/Tibyan/assets/143805211/1026b2fa-1b17-4608-aefd-ec6c7c7b02af.jpeg" width="300"> 
-
-
->***The image shows the box where you can change the filename in the **' Save As** field.***
+[*Click here for more details about downloading the corrected text file*](https://github.com/hloome8023/Tibyan/wiki/How-to-download-the-corrected-text)
 
 
 
-
-
-
-[Contact me for any questions](https://github.com/hloome8023/Tibyan/wiki/Contact-me)
+[Contact me for any questions](https://github.com/hloome8023/Tibyan/wiki/Contact-me)/////نعدييلل
 
 
 
