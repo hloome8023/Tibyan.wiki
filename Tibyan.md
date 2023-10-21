@@ -4,15 +4,15 @@ Here you will find an overview of the features of the Tibyan.
 # Detailed overview 
 
 ### About Tibyan
-##### [*description of the program*](https://github.com/hloome8023/Al-Tebyan/wiki/description-of-the-program)
+##### [*description of the program*](https://github.com/hloome8023/Tibyan/wiki/Description-of-the-program)
 
 
 ### Enter the text start correcting
-##### [*How to upload the file*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-upload-the-file)
+##### [*How to upload the file*](https://github.com/hloome8023/Tibyan/wiki/How-to-upload-the-file)
 
-##### [*How to write the text*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-write-the-text)
+##### [*How to write the text*](https://github.com/hloome8023/Tibyan/wiki/How-to-write-the-text)
 
-##### [*How to correct the text*](https://github.com/hloome8023/Al-Tebyan/wiki/How-to-Correct-the-text)
+##### [*How to correct the text*](https://github.com/hloome8023/Tibyan/wiki/How-to-correct-the-text)
 
 
 ### Save the corrected text
@@ -20,9 +20,9 @@ Here you will find an overview of the features of the Tibyan.
 
 
 ### Support
-##### [Frequently Asked Questions (FAQ)](https://github.com/hloome8023/Al-Tebyan/wiki/Frequently-Asked-Questions-(FAQ))
+##### [Frequently Asked Questions (FAQ)](https://github.com/hloome8023/Tibyan/wiki/Frequently-Asked-Questions-(FAQ))
 
-##### [Error codes](https://github.com/hloome8023/Al-Tebyan/wiki/Error-codes)
+##### [Error codes](https://github.com/hloome8023/Tibyan/wiki/Error-codes)
 
 
 
