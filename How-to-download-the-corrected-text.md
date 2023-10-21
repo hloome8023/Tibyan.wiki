@@ -65,6 +65,7 @@ You want to save your corrected file with the name **correted_file** on the **Di
 
 
 3-Select **Disktop** on (**Where**) icon 
+
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/2e941706-d13b-47b9-9d6c-6777c80ca95f" width="300"> 
 
 >**Step 3**
