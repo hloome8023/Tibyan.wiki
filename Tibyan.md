@@ -31,9 +31,9 @@ ___
  
 **Screenshot**
 
-<img src="https://github.com/hloome8023/Tibyan/assets/143805211/4cbba4f7-dc21-4e5b-8fb9-63ffa6c52ac2.jpeg" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/e24385d0-ba01-493e-b2c6-9caa9cb072b2" width="300"> 
 
->**This is the guide of Tibyan**
-(خطأ)
+>**This is the Tibyan main page**
+
 
 
