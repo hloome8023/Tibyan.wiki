@@ -29,7 +29,7 @@ You can download(تنزيل) the corrected(المصحح) text file, on this page
 >**Step 2**
 
 
-3-Select the location() where you want to save the file on **Where** icon 
+3-Select the location(الموقع) where you want to save the file on (**Where**) icon 
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/5d2588d2-7173-4451-95aa-76e599b0a988" width="300"> 
 
