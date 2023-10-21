@@ -71,7 +71,7 @@ ____
 
 
 
-<img src="https://github.com/hloome8023/Tibyan/assets/143805211/c72f7b4e-3595-4cc8-97ae-8da74d080526زjpeg" width="70"> [Loome8023@gmail.com](mailto:Loome8023@gmail.com)
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/c72f7b4e-3595-4cc8-97ae-8da74d080526زjpeg" width="70"> [tibyansoftware@gmail.com](mailto:tibyansoftware@gmail.com)
 
 
 
