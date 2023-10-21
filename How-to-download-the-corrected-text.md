@@ -15,31 +15,31 @@ You can download(تنزيل) the corrected(المصحح) text file, on this page
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/6fb2af8d-126b-461b-88e9-8304a46433d9" width="300">
 
 
->**** 
+>**Step 1** 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/88282f37-650b-4461-8a0e-e2517b149397" width="300">
 
 
->**** 
+>**Step 1** 
 
 2-You may rename the file by writing the new name on the (**save as**) box (صورة)
 
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/3d899419-c52f-48b9-a222-028d0096bd51" width="300"> 
 
->****
+>**Step 2**
 
 
 3-Select the location() where you want to save the file on **Where** icon (صورة)
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/5d2588d2-7173-4451-95aa-76e599b0a988" width="300"> 
 
->****
+>**Step 3**
 
 4-Click on (**Save***) button (صورة)
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/b2c0ba90-aec2-4613-8347-077dc06384fc" width="300"> 
 
->****
+>**Step 4**
 
 # Result
 
@@ -53,7 +53,7 @@ You want to save your corrected file with the name **correted_file** on the **Di
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/6fb2af8d-126b-461b-88e9-8304a46433d9" width="300"> 
 
->****
+>**Step 1**
 
 
 
@@ -61,20 +61,20 @@ You want to save your corrected file with the name **correted_file** on the **Di
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/a5313d8e-300a-4ecc-b45c-39a3683fe025" width="300"> 
 
->****
+>**Step 2**
 
 
 3-Select **Disktop** on (**Where**) icon (صورة)
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/2e941706-d13b-47b9-9d6c-6777c80ca95f" width="300"> 
 
->****
+>**Step 3**
 
 
 4-Click (**Save***) (صورة)
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/ce6da29a-4083-4093-a7ee-c4157dd1f0a6" width="300"> 
 
->****
+>**Step 4**
 
 
