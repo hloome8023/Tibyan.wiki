@@ -58,7 +58,7 @@ ________________
 
 
 
-[Contact me for any questions](https://github.com/hloome8023/Tibyan/wiki/Contact-me)/////نعدييلل
+[Contact me for any questions](https://github.com/hloome8023/Tibyan/wiki/Reference#contact-information%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84)
 
 
 
