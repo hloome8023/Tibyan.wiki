@@ -20,7 +20,7 @@ ___
 
 :purple_circle: **الرجاء ادخال النص** (empty text field error)
 
-You chose a file format other than **.txt**.
+You chose a file format other than **.txt**. It will not give you an error message immediately(فورا) but the file may not be read
 
 The chosen file should be in **.txt** format, Otherwise that may cause you an **empty text field** error.
 
