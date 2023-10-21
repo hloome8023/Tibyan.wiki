@@ -19,13 +19,13 @@ each mistake. And analyzes each sentence in the text, using Stanford CoreNLP mor
 
 | Tibyan guides | Usage |
 |---------|-------|
-|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/321fb69e-bf02-49d8-8ff0-68a5bf4f072d" width="200">|fdddddddddddddddddddddddf|
-|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/7ef7b525-920f-4d78-b172-634bd94874c7" width="200">|fddddddddddddddddddddddddddddddf|
+|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/321fb69e-bf02-49d8-8ff0-68a5bf4f072d" width="200">| To skip the Tibyan guides |
+|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/7ef7b525-920f-4d78-b172-634bd94874c7" width="200">|To go to the next page of the Tibyan guide|
 
 | To enter the text | Usage |
 |---------|-------|
-|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/ee2b067b-9d65-466e-907c-6cedbfee2fcd" width="220">|fddddddddddddddddddddddddddddddddddddddf|
-|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/dcf03a54-a009-4bdd-a8fa-6a1ec9834814" width="220">|ff|
+|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/ee2b067b-9d65-466e-907c-6cedbfee2fcd" width="220">|To write the text you want to correct|
+|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/dcf03a54-a009-4bdd-a8fa-6a1ec9834814" width="220">| To choose the file that contains the text you want to correct |
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/077cb31b-fcb1-4cac-90d6-2a089f5c077b" width="180"> | d gggggggggggggggggggggdd | 
 |<img src="https://github.com/hloome8023/Tibyan/assets/143805211/7468b7a6-705c-420f-9c40-4a1a72eb8403" width="180"> | ssjjjvgggggggggggjjjdd |
 
