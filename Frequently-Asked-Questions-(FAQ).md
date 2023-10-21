@@ -65,4 +65,3 @@ ________________
 
 
 
-[gfdsa](https://github.com/hloome8023/Tibyan/wiki/Error-codes#learrn-more-about-the-errors-that-may-occur-when-using-tibyan)
