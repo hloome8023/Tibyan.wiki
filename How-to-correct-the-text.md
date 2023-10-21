@@ -35,4 +35,4 @@
 (functional duc?)
 
 # Next task
-[*Click here to learn how to download the corrected text*](*https://github.com/hloome8023/Tibyan/wiki/How-to-download-the-corrected-text*)
+[*Click here to learn how to download the corrected text*](https://github.com/hloome8023/Tibyan/wiki/How-to-download-the-corrected-text)
