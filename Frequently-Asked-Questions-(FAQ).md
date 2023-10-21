@@ -2,7 +2,7 @@
 
 **Can I upload a PDF file?**
 
-*No, the program only accepts files with **txt** format and does not support uploading PDF files or any other type.*
+*Yes you can, but that may cause you an empty text field error!*
 ____________________
 **How can I upload a text file?**
 
@@ -64,6 +64,6 @@ ________________
 
 
 
-
+https://github.com/hloome8023/Tibyan/wiki/Error-codes#learrn-more-about-the-errors-that-may-occur-when-using-tibyan
 
 
