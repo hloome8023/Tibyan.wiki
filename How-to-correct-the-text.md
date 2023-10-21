@@ -24,6 +24,7 @@ You can correct a text, on this page you will find the steps to correct a text
 >**Step 2**
 
 3-Click on (**accept correction**) button 
+
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/de9803de-8ffe-456a-8bb5-173b249dde37" width="300"> 
 
 >**Step 3**
