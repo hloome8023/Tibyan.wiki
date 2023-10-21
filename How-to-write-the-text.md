@@ -15,14 +15,14 @@ You can write a text, On this page you will find the steps to write a text to be
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/ab4a2016-cbee-4fa7-8f51-a62a0518023f" width="300"> 
 
->****
+>**Step 1**
 
 
 2-Write the text you want to correct in the input area(مساحة الإدخال). 
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/e306d2e6-c1fb-4b78-be0d-5c3582ff83e1" width="300"> 
 
->****
+>**Step 2**
 
 # Result
 
@@ -30,7 +30,7 @@ The text you wrote will be shown on the screen with two options below to **corre
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/cd9167f8-599f-46b5-bf2f-0534d7d0f138" width="300"> 
 
->****
+>**Result**
 
 
 # Example
@@ -43,7 +43,7 @@ You want to write: (المعلمين متميزون, لذلك تم تكريم ا
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/ab4a2016-cbee-4fa7-8f51-a62a0518023f" width="300"> 
 
->****
+>**Step 1**
 
 
 
@@ -52,7 +52,7 @@ You want to write: (المعلمين متميزون, لذلك تم تكريم ا
 
 <img src="https://github.com/hloome8023/Tibyan/assets/143805211/5ba77e43-18b6-491a-b15a-2f8951ea5dfa" width="300"> 
 
->****
+>**Step 2**
 
 # Next task
 
