@@ -1,5 +1,5 @@
 # Summary
-You can write a text, in this page you will find the steps to write the text
+You can write a text, On this page you will find the steps to write the text
 
 # Prerequisites
 
@@ -14,7 +14,10 @@ You can write a text, in this page you will find the steps to write the text
 
 # Result
 
-The text you wrote will be shown on the screen with two options below to **correct the file** or **return to the home page**(انترفيس)
+The text you wrote will be shown on the screen with two options below to **correct the file** or **return to the home page**
+
+![image](https://github.com/hloome8023/Tibyan/assets/143805211/e1470a78-4c79-466f-850c-794196392afc)
+
 
 # Example
 
