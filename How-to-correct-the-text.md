@@ -11,7 +11,7 @@ You can correct a text, on this page you will find the steps to correct a text
 1-Click on (**detect text**) button (صورة)
 
 
-2-Select the correction(تصحيحات) that you want from the list of corrections if it is not empty (صورة)
+2-Select the corrections(تصحيحات) that you want from the list of corrections if it is not empty (صورة)
 
 
 3-Click on (**accept correction**) button (صورة)
