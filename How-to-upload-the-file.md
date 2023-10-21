@@ -23,7 +23,7 @@ The text in the file will appear on the screen with two options below to **corre
 
 # Example
 
-You want to upload a file named **testText.txt** that contains (المعلمين متميزون, لذلك تم تكريم افضل معلم, ولقد تم ترشيح من يستحق ذلك وفقا لمعيارين هما الإجتهاد والمثابرة)
+You want to upload a file named **testText.txt** that contains the text: (المعلمين متميزون, لذلك تم تكريم افضل معلم, ولقد تم ترشيح من يستحق ذلك وفقا لمعيارين هما الإجتهاد والمثابرة)
 
 1-Click (**upload file**)
 
