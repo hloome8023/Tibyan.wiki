@@ -11,36 +11,34 @@
 :purple_circle: *The text on the file must be written in Arabic*
 
 # Steps
-![image](https://github.com/hloome8023/Tibyan/assets/143805211/7871afb6-364c-4d86-8bf4-2946667821cb)
 
-1-Click on (**upload file**) button (صورة)
+1-Click on (**upload file**) button 
 
-<img src="" width="300"> 
-
->****
-
-![image](https://github.com/hloome8023/Tibyan/assets/143805211/7281decb-4ad2-4367-8ea8-4fa0c2aba271)
-
-2-Choose the file you want to correct (صورة)
-
-<img src="" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/7871afb6-364c-4d86-8bf4-2946667821cb" width="300"> 
 
 >****
 
-![image](https://github.com/hloome8023/Tibyan/assets/143805211/eb104357-fb78-432b-a357-12b336968de0)
 
-3-Click on (**open**) button (صورة)
 
-<img src="" width="300"> 
+2-Choose the file you want to correct
+
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/7281decb-4ad2-4367-8ea8-4fa0c2aba271" width="300"> 
+
+>****
+
+
+
+3-Click on (**open**) button 
+
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/eb104357-fb78-432b-a357-12b336968de0" width="300"> 
 
 >****
 
 # Result
-![image](https://github.com/hloome8023/Tibyan/assets/143805211/81646747-7d6c-4ab6-9143-9a68f86e265a)
 
 The text in the file will appear on the screen with two options below to **correct the file** or **return to the previous page* (انترفيس)
 
-<img src="" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/81646747-7d6c-4ab6-9143-9a68f86e265a" width="300"> 
 
 >****
 
@@ -48,29 +46,26 @@ The text in the file will appear on the screen with two options below to **corre
 
 You want to upload a file named **testText.txt** that contains the text: (المعلمين متميزون, لذلك تم تكريم افضل معلم, ولقد تم ترشيح من يستحق ذلك وفقا لمعيارين هما الإجتهاد والمثابرة)
 
-![image](https://github.com/hloome8023/Tibyan/assets/143805211/7871afb6-364c-4d86-8bf4-2946667821cb)
 
 1-Click (**upload file**)
 
-<img src="" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/7871afb6-364c-4d86-8bf4-2946667821cb" width="300"> 
 
 >****
-![image](https://github.com/hloome8023/Tibyan/assets/143805211/eb242b29-9754-4cfe-a01f-4644f177ba92)
+![image]()
 
 2-Select(حدد) **testText.txt**
 
-<img src="" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/eb242b29-9754-4cfe-a01f-4644f177ba92" width="300"> 
 
 >****
 
 
 3-Click (**open**), then the sentence will display on the screen
 
-<img src="" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/8758a08c-4b63-458e-8c20-4f5dd1b0d290" width="300"> 
 
 >****
-![image](https://github.com/hloome8023/Tibyan/assets/143805211/8758a08c-4b63-458e-8c20-4f5dd1b0d290)
-
 
 # Next task
 
