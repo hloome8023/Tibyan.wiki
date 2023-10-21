@@ -12,7 +12,10 @@
 
 # Steps
 
-1- *You must clicks on(**download file**)button* (صورة)
+1- *You must clicks on(**download file**)button*   
+    
+![image](https://github.com/hloome8023/Tibyan/assets/143805211/915f8a4e-cb88-455a-8a4f-8478e9cc77c9)
+
 
 2-*‏A window containing three boxes will appear on the screen*
 
