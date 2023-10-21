@@ -41,16 +41,19 @@ __________________
 **If no errors are shown, does it mean my sentence is correct?**
 
 *Yes, if no errors are indicated, your sentence is error-free(خالية من الاخطاء)*
+
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/0f119059-9b42-47f7-b2a3-8b1e92da84a9f.jpeg" width="300"> 
+
+
 ________________
 **Can I edit the filename after the correction?**
 
 *Yes, after clicking on the **" Upload File"** button, you can change the filename by typing the name that you want on the **"Save As"** box*
 
-<img src="https://github.com/hloome8023/Tibyan/assets/143805211/fb455e04-9b56-43ba-9ecd-7bd9fdfe12cc.jpeg" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/1026b2fa-1b17-4608-aefd-ec6c7c7b02af.jpeg" width="300"> 
 
 
 >***The image shows the box where you can change the filename in the **' Save As** field.***
-
 
 
 
