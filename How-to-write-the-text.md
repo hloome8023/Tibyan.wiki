@@ -28,7 +28,7 @@ You want to write: (المعلمين متميزون, لذلك تم تكريم ا
 
 1-Click (**write text**) (صوره)
 
-2-Write (المعلمين متميزون, لذلك تم تكريم افضل معلم, ولقد تم ترشيح من يستحق ذلك وفقا لمعيارين هما الإجتهاد والمثابرة) in the input area, and the text is shown on the screen (صوره)
+2-Write (المعلمين متميزون, لذلك تم تكريم افضل معلم, ولقد تم ترشيح من يستحق ذلك وفقا لمعيارين هما الإجتهاد والمثابرة) in the input area, the text is shown on the screen (صوره)
 
 # Next task
 
