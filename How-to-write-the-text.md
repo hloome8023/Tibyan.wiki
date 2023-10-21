@@ -8,9 +8,9 @@ You can write a text, On this page you will find the steps to write a text to be
 :purple_circle: *The text must be written in Arabic*
 
 # Steps
-1-Clicks on the (***write text***) button
+1-Clicks on the (***write text***) button (صوره)
 
-2-Write the text you want to correct
+2-Write the text you want to correct (صوره)
 
 # Result
 
@@ -25,11 +25,9 @@ You can write a text, On this page you will find the steps to write a text to be
 
 You want to write: (المعلمين متميزون, لذلك تم تكريم افضل معلم, ولقد تم ترشيح من يستحق ذلك وفقا لمعيارين هما الإجتهاد والمثابرة)
 
-1-Click (**write text**)
+1-Click (**write text**) (صوره)
 
-2-Write (المعلمين متميزون, لذلك تم تكريم افضل معلم, ولقد تم ترشيح من يستحق ذلك وفقا لمعيارين هما الإجتهاد والمثابرة), and the text will shown on the screen
-
-(functional duc?)
+2-Write (المعلمين متميزون, لذلك تم تكريم افضل معلم, ولقد تم ترشيح من يستحق ذلك وفقا لمعيارين هما الإجتهاد والمثابرة), and the text will shown on the screen (صوره)
 
 # Next task
 
