@@ -1,33 +1,33 @@
 # Summary
-You can write a text, On this page you will find the steps to write the text
+You can write a text, On this page you will find the steps to write a text to be corrected
 
 # Prerequisites
 
-:purple_circle: *You have started the Tibyan app*
+:purple_circle: *You have started Tibyan*
 
 :purple_circle: *The text must be written in Arabic*
 
 # Steps
-1-*Clicks on the (***write text***) button*
+1-Clicks on the (***write text***) button
 
-2-*Write the text you want to correct*
+2-Write the text you want to correct
 
 # Result
 
-*The text you wrote will be shown on the screen with two options below to **correct the text** or **return to the home page***
+*The text you wrote will be shown on the screen with two options below to **correct the text** or **return to the main page***
 
 
-<img src="https://github.com/hloome8023/Tibyan/assets/143805211/e1470a78-4c79-466f-850c-794196392afc.jpeg" width="300"> 
+<img src="https://github.com/hloome8023/Tibyan/assets/143805211/e1470a78-4c79-466f-850c-794196392afc.jpeg" width="300"> (خطأ)
 
 
 
 # Example
 
-*You want to write the sentence* (المعلمين....)
+You want to write: (المعلمين متميزون, لذلك تم تكريم افضل معلم, ولقد تم ترشيح من يستحق ذلك وفقا لمعيارين هما الإجتهاد والمثابرة)
 
-1-*Click* (***write text***)
+1-Click (**write text**)
 
-2-*Write the sentence*
+2-Write (المعلمين متميزون, لذلك تم تكريم افضل معلم, ولقد تم ترشيح من يستحق ذلك وفقا لمعيارين هما الإجتهاد والمثابرة), and the text will shown on the screen
 
 (functional duc?)
 
