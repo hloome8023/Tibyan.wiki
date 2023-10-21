@@ -2,9 +2,9 @@
 You can correct a text, on this page you will find the steps to correct a text
 
 # Prerequisites
-:purple_circle:You have started Tibyan
+:purple_circle: *You have started Tibyan*
 
-:purple_circle: You must have uploaded a file or written a text in Arabic
+:purple_circle: *You must have uploaded a file or written a text in Arabic*
 
 # Steps
 
