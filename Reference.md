@@ -44,8 +44,8 @@ Tibyan analyzes(يحلل) each sentence in the text, using **Stanford CoreNLP mo
 
 | To deal with corrections(التصحيحات) | Usage |
 |---------|-------|
-|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/22c16214-cc4b-461c-b40b-aeff32324ae1" width="250">| To accept(قبول) corrections |
-|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/33304f49-be16-4105-bbc7-f1c6c0c026cb" width="250">| To reject(رفض) corrections |
+|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/22c16214-cc4b-461c-b40b-aeff32324ae1" width="250">|  To reject(رفض) corrections |
+|<img src="https://github.com/hloome8023/Tibyan/assets/143805211/33304f49-be16-4105-bbc7-f1c6c0c026cb" width="250">|To accept(قبول) corrections |
 
 
 | To finish | Usage |
